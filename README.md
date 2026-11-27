@@ -14,6 +14,14 @@ Sniffer et émetteur du bus IBUS d'une VMC double flux **Aldes Dee Fly**, réali
 
 Paramètres série du bus : 2400 bauds, 8 bits, parité paire, 1 bit de stop.
 
+## Méthode et limites
+
+Je n'ai pas d'interface AldeConnect, donc je n'ai aucune documentation officielle du protocole. Le mapping des trames est déduit par des commandes et des expériences : envoi d'ordres de vitesse et de bypass, appuis horodatés sur le clavier de la VMC, mesures au sèche-cheveux pour les températures. Chaque attribution est donc une hypothèse tant qu'elle n'est pas vérifiée, et les points restés incertains sont listés dans [`docs/incertitudes.md`](docs/incertitudes.md).
+
+## Journal des trames
+
+Une automatisation Home Assistant peut écrire chaque trame reçue (RX) et émise (TX) dans un fichier, avec son horodatage, via un service de notification vers un fichier. Elle se déclenche à chaque changement des capteurs de dernière trame reçue et envoyée. Limite : deux trames identiques consécutives ne sont consignées qu'une fois, car le capteur ne change pas d'état.
+
 ## Résultats
 
 Le bus transporte trois types de trames décodées, vérifiées par somme de contrôle :

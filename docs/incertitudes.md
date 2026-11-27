@@ -1,5 +1,9 @@
 # Incertitudes et points non tranchés
 
+## Absence de documentation officielle
+
+Il n'existe pas d'interface AldeConnect pour ce modèle. Le mapping des trames est donc déduit d'expériences (ordres envoyés, appuis horodatés sur le clavier, mesures ponctuelles), sans référence de l'éditeur. Chaque attribution est une hypothèse vérifiée par observation, pas une spécification.
+
 ## Températures CTN (réponse, octets 8 et 9)
 
 - L'octet 9 (aspiration dans le logement) est probable : un test au sèche-cheveux a fait monter cet octet de +12 à +14 unités, contre +3 à +5 pour l'autre. La valeur 59 (19 °C) correspond à un calibrage à 18,4 °C.
