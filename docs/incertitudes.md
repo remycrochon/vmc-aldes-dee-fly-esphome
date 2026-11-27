@@ -2,7 +2,7 @@
 
 ## Absence de documentation officielle
 
-Il n'existe pas d'interface AldeConnect pour ce modèle. Le mapping des trames est donc déduit d'expériences (ordres envoyés, appuis horodatés sur le clavier, mesures ponctuelles), sans référence de l'éditeur. Chaque attribution est une hypothèse vérifiée par observation, pas une spécification.
+Une interface AldeConnect existe pour ce modèle, mais l'auteur ne la possède pas et ne peut donc pas l'utiliser pour pousser les essais plus loin. Le mapping des trames est donc déduit d'expériences (ordres envoyés, appuis horodatés sur le clavier, mesures ponctuelles), sans référence de l'éditeur. Chaque attribution est une hypothèse vérifiée par observation, pas une spécification.
 
 ## Températures CTN (réponse, octets 8 et 9)
 

@@ -16,7 +16,7 @@ Paramètres série du bus : 2400 bauds, 8 bits, parité paire, 1 bit de stop.
 
 ## Méthode et limites
 
-Je n'ai pas d'interface AldeConnect, donc je n'ai aucune documentation officielle du protocole. Le mapping des trames est déduit par des commandes et des expériences : envoi d'ordres de vitesse et de bypass, appuis horodatés sur le clavier de la VMC, mesures au sèche-cheveux pour les températures. Chaque attribution est donc une hypothèse tant qu'elle n'est pas vérifiée, et les points restés incertains sont listés dans [`docs/incertitudes.md`](docs/incertitudes.md).
+Une interface AldeConnect existe pour ce modèle, mais je ne la possède pas et ne peux donc pas pousser les essais plus loin avec elle. Le mapping des trames est déduit par des commandes et des expériences : envoi d'ordres de vitesse et de bypass, appuis horodatés sur le clavier de la VMC, mesures au sèche-cheveux pour les températures. Chaque attribution est donc une hypothèse tant qu'elle n'est pas vérifiée, et les points restés incertains sont listés dans [`docs/incertitudes.md`](docs/incertitudes.md).
 
 ## Journal des trames
 
