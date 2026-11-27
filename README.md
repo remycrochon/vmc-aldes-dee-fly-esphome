@@ -6,7 +6,7 @@ Sniffer et émetteur du bus IBUS d'une VMC double flux **Aldes Dee Fly**, réali
 
 ## Matériel et montage
 
-- ESP32 (ESP32-DEV, CH340).
+- ESP32 (ESP32-DEV, CH340), alimenté par son port USB.
 - Interface opto-isolée : 2 optocoupleurs PC817, un en réception (RX) et un en émission (TX), pour isoler l'ESP32 du bus 24 V.
 - Schéma de l'interface :
 
