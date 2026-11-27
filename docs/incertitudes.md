@@ -1,0 +1,27 @@
+# Incertitudes et points non tranchés
+
+## Températures CTN (réponse, octets 8 et 9)
+
+- L'octet 9 (aspiration dans le logement) est probable : un test au sèche-cheveux a fait monter cet octet de +12 à +14 unités, contre +3 à +5 pour l'autre. La valeur 59 (19 °C) correspond à un calibrage à 18,4 °C.
+- L'attribution de l'octet 8 à l'air neuf n'est pas confirmée.
+- La conversion `octet − 40` est validée sur deux points seulement. Elle est moins fiable lors des variations rapides, à cause de l'inertie des CTN.
+
+## Débits mesurés (réponse, octets 13-14 et 17-18)
+
+Les deux valeurs montent avec la vitesse. Le sens (soufflage ou extraction) n'est pas tranché. Un test est à faire : bloquer une bouche pendant une capture, ou mesurer à l'anémomètre.
+
+## Autres octets de la réponse
+
+Plusieurs octets ne sont pas identifiés. Un octet pourrait correspondre au capteur de pression du filtre, mais ce n'est pas confirmé.
+
+## Émetteur de la trame de sondage
+
+Non renseigné. La trame n'est pas émise par l'ESP128, qui n'émet que lorsqu'un bouton est appuyé. Elle est probablement émise par la commande murale, mais ce n'est pas vérifié.
+
+## Trame de la bouche cuisine (20 octets)
+
+Non décodée. Vue une seule fois, donc sa structure et sa somme de contrôle (≡ `0xAB`) sont à confirmer.
+
+## Octet variable de la commande (octet 9)
+
+Valeur `0B` ou `0D` selon la vitesse, valeurs hautes sur les trames de bypass. Son rôle n'est pas identifié.

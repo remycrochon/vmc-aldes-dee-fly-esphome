@@ -1,0 +1,44 @@
+# VMC Aldes Dee Fly pilotée par ESPHome
+
+Sniffer et émetteur du bus IBUS d'une VMC double flux **Aldes Dee Fly**, réalisé avec un ESP32 sous ESPHome. Le projet décode les trames du bus, publie les valeurs décodées dans Home Assistant et permet d'envoyer les ordres de vitesse et de bypass.
+
+> **Avertissement.** Le bus IBUS fonctionne en 24 V. Toute intervention sur la VMC ou sur son bus se fait à vos risques. Faites appel à un électricien si vous n'êtes pas à l'aise. Le projet n'est ni validé ni garanti par Aldes.
+
+## Matériel et montage
+
+- ESP32 (ESP32-DEV, CH340).
+- Interface opto-isolée : 2 optocoupleurs PC817, un en réception (RX) et un en émission (TX), pour isoler l'ESP32 du bus 24 V.
+- Schéma de l'interface :
+
+![Schéma de l'interface IBUS](docs/schema/schema-interface-ibus.png)
+
+Paramètres série du bus : 2400 bauds, 8 bits, parité paire, 1 bit de stop.
+
+## Résultats
+
+Le bus transporte trois types de trames décodées, vérifiées par somme de contrôle :
+
+- une trame de **sondage** (18 octets), qui porte la vitesse demandée, l'état du bypass et deux consignes ;
+- une trame de **commande** (18 octets), qui porte l'ordre de vitesse ou de bypass ;
+- une trame de **réponse** (32 octets), qui porte deux débits mesurés, des échos des consignes et deux températures (CTN).
+
+Le détail octet par octet est dans [`docs/trames.md`](docs/trames.md). Les points non confirmés sont dans [`docs/incertitudes.md`](docs/incertitudes.md).
+
+Les numéros d'octets sont comptés à partir de 1 dans toute la documentation.
+
+## Fichiers
+
+- `esphome/esp128-sniffer.yaml` : configuration ESPHome du sniffer et de l'émetteur.
+- `esphome/secrets.yaml.exemple` : modèle des secrets à renseigner.
+- `docs/trames.md` : tableau des trames.
+- `docs/incertitudes.md` : hypothèses et points non tranchés.
+
+## Remerciements et sources d'inspiration
+
+- [YannDoublet/iBUS-Aldes-Sniffer](https://github.com/YannDoublet/iBUS-Aldes-Sniffer) : montage et approche du sniffing IBUS (à l'origine pour Raspberry Pi Pico, autre modèle Aldes).
+- [Fredzxda/esphome-aldes-easyhome](https://github.com/Fredzxda/esphome-aldes-easyhome) : paramètres série (2400 bauds, parité paire) ; testé par lecture du code, pas sur le terrain. Ce composant ne fonctionne pas tel quel avec le Dee Fly.
+- Le fil de discussion [HACF sur les VMC Aldes EasyHOME / PureFlow](https://forum.hacf.fr/t/vmc-aldes-easyhome-pureair-premium-aldes-pureflow-mqtt/68269) pour les échanges sur le bus IBUS.
+
+## Licence
+
+MIT, voir [LICENSE](LICENSE).
