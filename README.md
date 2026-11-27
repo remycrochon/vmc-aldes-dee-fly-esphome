@@ -14,6 +14,10 @@ Sniffer et émetteur du bus IBUS d'une VMC double flux **Aldes Dee Fly**, réali
 
 Paramètres série du bus : 2400 bauds, 8 bits, parité paire, 1 bit de stop.
 
+Commande murale utilisée pour les essais (photo de l'auteur). Au moment de la photo, la vitesse 2 est active (témoin vert) :
+
+![Commande murale Dee Fly](docs/photos/commande-murale-dee-fly.jpg)
+
 ## Méthode et limites
 
 Une interface AldeConnect existe pour ce modèle, mais je ne la possède pas et ne peux donc pas pousser les essais plus loin avec elle. Le mapping des trames est déduit par des commandes et des expériences : envoi d'ordres de vitesse et de bypass, appuis horodatés sur le clavier de la VMC, mesures au sèche-cheveux pour les températures. Chaque attribution est donc une hypothèse tant qu'elle n'est pas vérifiée, et les points restés incertains sont listés dans [`docs/incertitudes.md`](docs/incertitudes.md).
