@@ -47,6 +47,10 @@ Les numéros d'octets sont comptés à partir de 1 dans toute la documentation.
 - [Fredzxda/esphome-aldes-easyhome](https://github.com/Fredzxda/esphome-aldes-easyhome) : paramètres série (2400 bauds, parité paire) ; testé par lecture du code, pas sur le terrain. Ce composant ne fonctionne pas tel quel avec le Dee Fly.
 - Le fil de discussion [HACF sur les VMC Aldes EasyHOME / PureFlow](https://forum.hacf.fr/t/vmc-aldes-easyhome-pureair-premium-aldes-pureflow-mqtt/68269) pour les échanges sur le bus IBUS.
 
+## Pour aller plus loin
+
+D'autres projets domotiques (ESP, Home Assistant, Proxmox) sont décrits sur le blog [domo.rem81.com](https://domo.rem81.com).
+
 ## Licence
 
 MIT, voir [LICENSE](LICENSE).
