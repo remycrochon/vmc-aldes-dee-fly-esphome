@@ -41,6 +41,10 @@ Les numéros d'octets sont comptés à partir de 1 dans toute la documentation.
 - `docs/trames.md` : tableau des trames.
 - `docs/incertitudes.md` : hypothèses et points non tranchés.
 
+## Documentation de référence
+
+- Notice de montage et conseils d'utilisation « VMC double flux Dee Fly » d'Aldes, réf. 29730-C (pages 13, 15 et 16 pour le câblage du bus, l'auto-amplificateur de la bouche cuisine et la commande). Le document n'est pas fourni dans ce dépôt.
+
 ## Remerciements et sources d'inspiration
 
 - [YannDoublet/iBUS-Aldes-Sniffer](https://github.com/YannDoublet/iBUS-Aldes-Sniffer) : montage et approche du sniffing IBUS (à l'origine pour Raspberry Pi Pico, autre modèle Aldes).
