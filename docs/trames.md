@@ -4,10 +4,10 @@ Numérotation des octets : **à partir de 1**.
 
 | Trame | Longueur | En-tête | Somme de contrôle (mod 256) | Émetteur | Statut |
 |---|---|---|---|---|---|
-| Sondage | 18 o | `00 40 0F FA` | ≡ `0xFF` | Non confirmé (probablement la commande murale) | Décodé |
-| Commande | 18 o | `00 00 11 FB` | ≡ `0x00` | Télécommande murale ; boutons ESP128 | Décodé |
-| Réponse | 32 o | `40 00 1D 31` | ≡ `0x3F` | Caisson VMC | Partiel |
-| Bouton cuisine | 20 o | `AC 00 11 FB` | ≡ `0xAB` (règle non reconnue) | Bouche Bahia (cuisine) | Non décodé |
+| Sondage | 18 o | `00 40 0F FA` | ≡ `0xFF` | Interface Aldes, carte mère ou bouche Bahia Curve (non confirmé) | Décodé |
+| Commande | 18 o | `00 00 11 FB` | ≡ `0x00` | Interface Aldes (commande murale) ; boutons ESP128 | Décodé |
+| Réponse | 32 o | `40 00 1D 31` | ≡ `0x3F` | Carte mère du caisson (probable) | Partiel |
+| Bouton cuisine | 20 o | `AC 00 11 FB` | ≡ `0xAB` (règle non reconnue) | Bouche Bahia Curve de la cuisine | Non décodé |
 
 Périodicité : la trame de sondage et la trame de réponse alternent toutes les 28 à 30 secondes environ. Les trames de commande n'apparaissent qu'à l'appui d'un bouton.
 

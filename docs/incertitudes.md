@@ -20,7 +20,7 @@ Plusieurs octets ne sont pas identifiés. Un octet pourrait correspondre au capt
 
 ## Émetteur de la trame de sondage
 
-Non renseigné. La trame n'est pas émise par l'ESP128, qui n'émet que lorsqu'un bouton est appuyé. Elle est probablement émise par la commande murale, mais ce n'est pas vérifié.
+Les trames du bus sont émises soit par l'interface Aldes (commande murale), soit par la carte mère du caisson, soit par la bouche Bahia Curve de la cuisine. L'émetteur exact de la trame de sondage n'est pas vérifié. La trame n'est pas émise par l'ESP128, qui n'émet que lorsqu'un bouton est appuyé.
 
 ## Trame de la bouche cuisine (20 octets)
 
