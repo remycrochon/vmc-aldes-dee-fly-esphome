@@ -59,6 +59,8 @@ Les numéros d'octets sont comptés à partir de 1 dans toute la documentation.
 
 D'autres projets domotiques (ESP, Home Assistant, Proxmox) sont décrits sur le blog [domo.rem81.com](https://domo.rem81.com).
 
+La régulation de cette VMC (pilotage automatique selon le CO2 et le CO, puis envoi des ordres de vitesse à ce sniffer) fait l'objet d'un article : [HA : régulation d'une VMC double flux Aldes Dee Fly avec ESPHome](https://domo.rem81.com/index.php/2026/11/28/ha-regulation-dune-vmc-double-flux-aldes-dee-fly-avec-esphome-v2026_11/).
+
 ## Licence
 
 MIT, voir [LICENSE](LICENSE).
